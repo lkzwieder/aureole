@@ -22,7 +22,7 @@ Then open **Aureole** from the launcher (`Super + Space`). Run the same line aga
 
 It needs Omarchy. [The script](install.sh) installs missing build packages with `pacman` (asking for your password), builds Aureole and its tracker [gnomon](https://github.com/lkzwieder/gnomon) into `~/.local`, starts the tracker and adds the bar icon.
 
-**Time per website** is optional: `gnomon browser install` adds an extension for Brave, Chrome and Chromium that reports only the active site's host, such as `github.com`. Restart the browser afterwards, then choose the browser on the ring to see its sites.
+To see which websites take your time, [turn on the browser extension](#track-time-per-website) next.
 
 <details>
 <summary>Install by hand</summary>
@@ -42,6 +42,42 @@ omarchy plugin add https://github.com/lkzwieder/aureole.git --enable
 If a command is not found, add `~/.local/bin` to your `PATH`.
 
 </details>
+
+## Track time per website
+
+Out of the box, all your browsing counts as one app. The bundled **Gnomon Site Tracker** extension splits it by site. **The installer does not turn it on**, because it changes your browser's settings. It works with Brave, Chrome and Chromium.
+
+**1. Install the extension**
+
+```bash
+gnomon browser install
+```
+
+**2. Quit the browser completely and open it again**
+
+The extension loads only when the browser starts, and closing the windows may leave it running in the background. Save your work, then quit it with the line for your browser:
+
+```bash
+pkill -o -x brave      # Brave
+pkill -o -x chrome     # Chrome
+pkill -o -x chromium   # Chromium
+```
+
+**3. Visit any website, then check the connection**
+
+```bash
+gnomon browser status
+```
+
+Look for `connected this session: yes`. Then choose the browser on the ring to see its sites.
+
+**Still `no`?** Your browser may ignore extensions loaded this way. Load it by hand:
+
+1. Open `brave://extensions` or `chrome://extensions`.
+2. Turn on **Developer mode**.
+3. Choose **Load unpacked** and pick `~/.local/share/gnomon/browser-extension`. If you cannot see `.local`, press `Ctrl+H`.
+
+The extension shares only the active site's host, such as `github.com`, with gnomon on your own machine. Titles, paths and full URLs are never sent.
 
 ## In the bar
 
