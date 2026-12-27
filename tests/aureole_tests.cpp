@@ -293,6 +293,9 @@ private slots:
         QVERIFY(githubFound);
         QVERIFY(chatFound);
         QCOMPARE(aureole::categoryForSite("youtube.com"), QString("Media"));
+        QCOMPARE(aureole::categoryForSite("claude.ai"), QString("Work"));
+        QCOMPARE(aureole::categoryForApp("claude-desktop"), QString("Work"));
+        QCOMPARE(aureole::appDisplayName("claude-desktop"), QString("Claude"));
         QVERIFY(aureole::isBrowserApp("brave-browser"));
         QVERIFY(!aureole::isBrowserApp("brave-web.whatsapp.com__-Default"));
 
