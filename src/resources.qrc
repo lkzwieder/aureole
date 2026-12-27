@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="AppsCard.qml">AppsCard.qml</file>
+        <file alias="AuroraBackdrop.qml">AuroraBackdrop.qml</file>
+        <file alias="AureoleWheel.qml">AureoleWheel.qml</file>
+        <file alias="BudgetCard.qml">BudgetCard.qml</file>
+        <file alias="FocusCard.qml">FocusCard.qml</file>
+        <file alias="FocusGauge.qml">FocusGauge.qml</file>
+        <file alias="HourRhythm.qml">HourRhythm.qml</file>
+        <file alias="InsightCard.qml">InsightCard.qml</file>
+        <file alias="Logomark.qml">Logomark.qml</file>
+        <file alias="NowCard.qml">NowCard.qml</file>
+        <file alias="PulseWave.qml">PulseWave.qml</file>
+        <file alias="RhythmCard.qml">RhythmCard.qml</file>
+        <file alias="WeekCard.qml">WeekCard.qml</file>
+        <file alias="WeekColumns.qml">WeekColumns.qml</file>
+        <file alias="WheelCard.qml">WheelCard.qml</file>
+        <file alias="aureole.svg">../share/aureole.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+        <file alias="i18n/es.json">i18n/es.json</file>
+        <file alias="i18n/ar.json">i18n/ar.json</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,18 @@
+{
+  "loading": "جارٍ قراءة اليوم…",
+  "tooltip": "%1 على الشاشة · %2",
+  "today": "على الشاشة اليوم",
+  "now": "الآن: %1",
+  "away": "لا توجد نافذة نشطة",
+  "offline": "المتتبع غير متصل: شغّل gnomon-tracker.service",
+  "budget.left": "متبقٍ %1",
+  "budget.over": "تجاوز بمقدار %1",
+  "budget.total": "من %1",
+  "focus": "التركيز %1/100",
+  "deep": "%1 تركيز عميق",
+  "open": "فتح Aureole",
+  "problem.missing": "تطبيق Aureole غير مثبت. تحتاج الأيقونة إلى تطبيق aureole ومتتبع gnomon.",
+  "problem.failed": "تعذر على Aureole قراءة اليوم.",
+  "notify.title": "انتهت الميزانية اليومية",
+  "notify.body": "%1 على الشاشة اليوم من أصل %2."
+}

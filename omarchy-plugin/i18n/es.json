@@ -1,0 +1,18 @@
+{
+  "loading": "Leyendo el día…",
+  "tooltip": "%1 en pantalla · %2",
+  "today": "en pantalla hoy",
+  "now": "Ahora: %1",
+  "away": "Sin ventana activa",
+  "offline": "Tracker desconectado: iniciá gnomon-tracker.service",
+  "budget.left": "Quedan %1",
+  "budget.over": "%1 de más",
+  "budget.total": "de %1",
+  "focus": "Foco %1/100",
+  "deep": "%1 profundo",
+  "open": "Abrir Aureole",
+  "problem.missing": "Aureole no está instalado. El ícono necesita la app aureole y el tracker gnomon.",
+  "problem.failed": "Aureole no pudo leer el día.",
+  "notify.title": "Presupuesto diario agotado",
+  "notify.body": "%1 en pantalla hoy, de %2."
+}

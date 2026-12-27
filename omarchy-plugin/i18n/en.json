@@ -1,0 +1,18 @@
+{
+  "loading": "Reading the day…",
+  "tooltip": "%1 on screen · %2",
+  "today": "on screen today",
+  "now": "Now: %1",
+  "away": "No focused window",
+  "offline": "Tracker offline: start gnomon-tracker.service",
+  "budget.left": "%1 left",
+  "budget.over": "%1 over",
+  "budget.total": "of %1",
+  "focus": "Focus %1/100",
+  "deep": "%1 deep",
+  "open": "Open Aureole",
+  "problem.missing": "Aureole is not installed. The bar icon needs the aureole app and the gnomon tracker.",
+  "problem.failed": "Aureole could not read the day.",
+  "notify.title": "Daily budget spent",
+  "notify.body": "%1 on screen today, out of %2."
+}

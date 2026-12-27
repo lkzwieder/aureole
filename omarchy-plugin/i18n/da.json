@@ -1,0 +1,18 @@
+{
+  "loading": "Læser dagen…",
+  "tooltip": "%1 på skærmen · %2",
+  "today": "på skærmen i dag",
+  "now": "Nu: %1",
+  "away": "Intet aktivt vindue",
+  "offline": "Tracker offline: start gnomon-tracker.service",
+  "budget.left": "%1 tilbage",
+  "budget.over": "%1 over",
+  "budget.total": "af %1",
+  "focus": "Fokus %1/100",
+  "deep": "%1 dybt",
+  "open": "Åbn Aureole",
+  "problem.missing": "Aureole er ikke installeret. Ikonet kræver appen aureole og trackeren gnomon.",
+  "problem.failed": "Aureole kunne ikke læse dagen.",
+  "notify.title": "Dagens budget er brugt",
+  "notify.body": "%1 på skærmen i dag ud af %2."
+}

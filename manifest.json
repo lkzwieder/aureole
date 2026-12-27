@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lkzwieder.aureole",
+  "name": "Aureole",
+  "version": "1.0.0",
+  "author": "lkzwieder",
+  "license": "LicenseRef-MITNC-1.0",
+  "description": "Your day on screen in the bar: time, daily budget, focus and top apps. Warns once when the budget runs out.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "omarchy-plugin/BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Aureole",
+    "description": "Screen time, daily budget, focus and top apps. Needs the aureole app and gnomon.",
+    "category": "Info",
+    "aliases": ["aureole", "screen time", "focus"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

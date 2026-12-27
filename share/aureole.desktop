@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Aureole
+Comment=Screen time in orbit
+Comment[es]=Tiempo de pantalla en órbita
+Comment[da]=Skærmtid i bane
+Comment[ar]=وقت الشاشة في مدار
+Exec=aureole open
+Icon=aureole
+Terminal=false
+Categories=Utility;Monitor;
+StartupWMClass=aureole
